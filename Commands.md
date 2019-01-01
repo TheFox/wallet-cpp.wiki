@@ -6,6 +6,7 @@ $ wallet <command> [options]
 
 ## Common options
 
+- `--verbose`: (optional) Verbose log output.
 - `--wallet <path>`: (optional) Path to the wallet repository.
 - `--date <string>`: (optional) Set or filter by Date. (Format: YYYY-MM-DD)
 - `--category <string>`: (optional) Set or filter by Category.
@@ -92,6 +93,7 @@ $ wallet html [options]
 
 Options
 
+- `--verbose`: (optional) Verbose log output.
 - `--path <string>`: (optional) Output directory path. (Default: `<wallet>/html`)
 
 Example: create HTML files inside the wallet repository. Will be `/path/to/wallet/html`.
