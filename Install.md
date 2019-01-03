@@ -1,3 +1,36 @@
+## Dependencies
+
+- [CMake](https://cmake.org/) (For building)
+- [Boost](https://www.boost.org/) (Filesystem / DateTime / Program Options)
+- [yaml-cpp](https://github.com/jbeder/yaml-cpp) (Data source)
+- [mstch](https://github.com/no1msd/mstch) (Mustache for C++: generate HTML files)
+
+### Optional
+
+- [termcolor](https://github.com/ikalnytskyi/termcolor) (Color in Terminal)
+- [Catch2](https://github.com/catchorg/Catch2) (Unit tests)
+- [gnuplot](http://www.gnuplot.info/)
+
+## Install on macOS via Homebrew
+
+1. Add the [`thefox/brewery`](https://github.com/TheFox/homebrew-brewery) tap to brew.
+	
+	```bash
+	$ brew tap thefox/brewery
+	```
+
+2. Actual installation
+	
+	```bash
+	$ brew install wallet-cpp
+	```
+
+3. Test successful installation:
+	
+	```bash
+	$ wallet-cpp --help
+	```
+
 ## Install via Debian repository
 
 Only Debian 9 (stretch) is supported.
@@ -38,5 +71,5 @@ wallet --help
 Go to the [GitHub releases page](https://github.com/TheFox/wallet-cpp/releases) and download the desired version file. Then run:
 
 ```bash
-sudo dpkg --install wallet-cpp.deb
+sudo dpkg --install <deb_file>
 ```
