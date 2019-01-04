@@ -22,13 +22,13 @@
 	$ brew tap thefox/brewery
 	```
 
-2. Actual installation
+2. Actual installation.
 	
 	```bash
 	$ brew install wallet-cpp
 	```
 
-3. Test successful installation:
+3. Test successful installation.
 	
 	```bash
 	$ wallet-cpp --help
