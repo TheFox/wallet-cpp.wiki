@@ -5,11 +5,14 @@
 - [yaml-cpp](https://github.com/jbeder/yaml-cpp) (Data source)
 - [mstch](https://github.com/no1msd/mstch) (Mustache for C++: generate HTML files)
 
+### Recommended
+
+- [gnuplot](http://www.gnuplot.info/)
+
 ### Optional
 
 - [termcolor](https://github.com/ikalnytskyi/termcolor) (Color in Terminal)
 - [Catch2](https://github.com/catchorg/Catch2) (Unit tests)
-- [gnuplot](http://www.gnuplot.info/)
 
 ## Install on macOS via Homebrew
 
