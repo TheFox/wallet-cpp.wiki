@@ -7,7 +7,7 @@ $ brew install boost yaml-cpp mstch gnuplot
 ### Debian 9 Dependencies
 
 ```bash
-$ sudo apt-get install --no-install-recommends gnuplot5 libboost-filesystem-dev libboost-program-options-dev libboost-date-time-dev
+$ sudo apt-get install --no-install-recommends dh-exec gnuplot5 libboost-filesystem-dev libboost-program-options-dev libboost-date-time-dev
 ```
 
 ## Build from Source
