@@ -41,32 +41,32 @@ Only Debian 9 (stretch) is supported.
 Add the public GPG key to the apt sources keyring:
 
 ```bash
-wget -qO - 'https://bintray.com/user/downloadSubjectPublicKey?username=bintray' | sudo apt-key add -
+$ wget -qO - 'https://bintray.com/user/downloadSubjectPublicKey?username=bintray' | sudo apt-key add -
 ```
 
 Verify key on the keyring. This should print out informations about the key:
 
 ```bash
-apt-key list bintray@bintray.com
+$ apt-key list bintray@bintray.com
 ```
 
 Add apt source file and update:
 
 ```bash
-echo "deb https://dl.bintray.com/thefox/jar stretch main" > /etc/apt/sources.list.d/fox21at.list
-apt-get update
+$ echo "deb https://dl.bintray.com/thefox/jar stretch main" > /etc/apt/sources.list.d/fox21at.list
+$ apt-get update
 ```
 
 Install the package:
 
 ```bash
-sudo apt-get install wallet-cpp
+$ sudo apt-get install wallet-cpp
 ```
 
 Now you can run the program:
 
 ```bash
-wallet --help
+$ wallet --help
 ```
 
 ## Install under Debian via .deb file
@@ -74,5 +74,5 @@ wallet --help
 Go to the [GitHub releases page](https://github.com/TheFox/wallet-cpp/releases) and download the desired version file. Then run:
 
 ```bash
-sudo dpkg --install <deb_file>
+$ sudo dpkg --install <deb_file>
 ```
