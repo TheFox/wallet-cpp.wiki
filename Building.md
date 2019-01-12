@@ -1,16 +1,16 @@
-### macOS Dependencies
+## macOS Dependencies
 
 ```bash
 $ brew install boost yaml-cpp mstch gnuplot
 ```
 
-### Debian 9 Dependencies
+## Debian 9 Dependencies
 
 ```bash
 $ sudo apt-get install --no-install-recommends gnuplot5 libboost-filesystem-dev libboost-program-options-dev libboost-date-time-dev
 ```
 
-### Dependencies for Building the Debian package
+## Dependencies for Building the Debian package
 
 ```bash
 $ sudo apt-get install -y devscripts dh-make dh-exec

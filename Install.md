@@ -5,11 +5,11 @@
 - [yaml-cpp](https://github.com/jbeder/yaml-cpp) (Data source)
 - [mstch](https://github.com/no1msd/mstch) (Mustache for C++: generate HTML files)
 
-### Recommended
+### Recommended Dependencies
 
 - [gnuplot](http://www.gnuplot.info/)
 
-### Optional
+### Optional Dependencies
 
 - [termcolor](https://github.com/ikalnytskyi/termcolor) (Color in Terminal)
 - [Catch2](https://github.com/catchorg/Catch2) (Unit tests)
@@ -41,19 +41,19 @@ Only Debian 9 (stretch) is supported.
 Add the public GPG key to the apt sources keyring:
 
 ```bash
-wget -qO - https://fox21.at/christian_mayer.asc | sudo apt-key add -
+wget -qO - 'https://bintray.com/user/downloadSubjectPublicKey?username=bintray' | sudo apt-key add -
 ```
 
 Verify key on the keyring. This should print out informations about the key:
 
 ```bash
-apt-key list 2814B4288C4594FF0BA75571F96ED997C9382D47
+apt-key list bintray@bintray.com
 ```
 
 Add apt source file and update:
 
 ```bash
-echo 'deb https://debian.fox21.at/ stretch main' > /etc/apt/sources.list.d/fox21at.list
+echo "deb https://dl.bintray.com/thefox/jar stretch main" > /etc/apt/sources.list.d/fox21at.list
 apt-get update
 ```
 
