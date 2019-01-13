@@ -34,6 +34,13 @@ If you want to install Wallet, run:
 $ ./bin/install.sh
 ```
 
+CMake can take a few options.
+
+Variable             | Type   | Description
+---------------------|--------|--------------
+CMAKE_INSTALL_PREFIX | String | The install location.
+PROJECT_SHARE_PREFIX | String | The share/ folder location. Default: `<install_prefix>/share/wallet_cpp`
+
 ## Manually build from source
 
 ```bash
