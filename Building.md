@@ -40,7 +40,7 @@ Variable             | Type   | Description
 --------------------------------|--------|------------------------------------
 CMAKE_INSTALL_PREFIX            | String | The install location.
 PROJECT_SHARE_PREFIX            | String | The share/ folder location. Default: `<install_prefix>/share/wallet_cpp`
-PROJECT_SHARE_RESOURCES_PREFIX  | String | The resources/ folder location. Default: `<share_prefix>/resources`
+PROJECT_RESOURCES_PREFIX  | String | The resources/ folder location. Default: `<share_prefix>/resources`
 
 ## Manually build from source
 
