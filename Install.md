@@ -31,7 +31,7 @@
 3. Test successful installation.
 	
 	```bash
-	$ wallet-cpp --help
+	$ wallet --help
 	```
 
 ## Install via Debian repository
