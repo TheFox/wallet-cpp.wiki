@@ -41,7 +41,7 @@ Options
 - `--revenue <number>` (optional)
 - `--expense <number>` (optional)
 - `--category <string>`: (optional) Set a category. (Default: `default`)
-- `--epic <string>`: (optional) Set an Epic handle. If the epic does not exist a new one will be created. (Default: `default`)
+- `--epic <string>`: (optional) Set an Epic handle. If the Epic does not exist a new one will be created. (Default: `default`)
 - `--comment <string>` (optional)
 - `--interactive`: (optional) Add entry interactively.
 - `--force`: (optional) This will add the entry even if `--id` is provided and already exists in the database.
