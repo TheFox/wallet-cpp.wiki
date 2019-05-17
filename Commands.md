@@ -123,3 +123,15 @@ Options
 - `--title <string>` (optional)
 - `--bgcolor <string>` (optional)
 - `--remove`: For removing an epic by handle.
+
+Example: Add or update an existing Epic.
+
+```bash
+$ wallet epic --handle epic1 --title 'My Epic1'
+```
+
+Example: Remove an Epic by handle.
+
+```bash
+$ wallet epic --handle epic1 --remove
+```
