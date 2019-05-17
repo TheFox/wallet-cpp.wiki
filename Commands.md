@@ -8,8 +8,10 @@ $ wallet <command> [options]
 
 - `--verbose`: (optional) Verbose log output.
 - `--wallet <path>`: (optional) Path to the wallet repository.
+- `--title <string>`: Used for Entry title or Epic title.
 - `--date <string>`: (optional) Set or filter by Date. (Format: YYYY-MM-DD)
 - `--category <string>`: (optional) Set or filter by Category.
+- `--epic <string>`: (optional) Set or filter by Epic handle.
 
 ## Init command
 
@@ -39,6 +41,7 @@ Options
 - `--revenue <number>` (optional)
 - `--expense <number>` (optional)
 - `--category <string>`: (optional) Set a category. (Default: `default`)
+- `--epic <string>`: (optional) Set an Epic handle. If the epic does not exist a new one will be created. (Default: `default`)
 - `--comment <string>` (optional)
 - `--interactive`: (optional) Add entry interactively.
 - `--force`: (optional) This will add the entry even if `--id` is provided and already exists in the database.
@@ -107,3 +110,16 @@ Example: create HTML files in a different directory.
 ```bash
 $ wallet html -w /path/to/wallet -p /path/to/html
 ```
+
+## Epic Command
+
+```bash
+$ wallet epic [options]
+```
+
+Options
+
+- `--handle <string>` (required)
+- `--title <string>` (optional)
+- `--bgcolor <string>` (optional)
+- `--remove`: For removing an epic by handle.
