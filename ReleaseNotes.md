@@ -5,7 +5,7 @@
 1. Adapt `CHANGELOG-vx.md`.
 2. Adapt `debian/changelog`.
 3. Adapt `CMakeLists.txt`: empty `PROJECT_VERSION_APPENDIX` variable.
-4. Run `git srelease x.x.x CHANGELOG-v*.md CMakeLists.txt debian/changelog`; and push, etc.
+4. Run `git release x.x.x CHANGELOG-v*.md CMakeLists.txt debian/changelog`; and push, etc.
 
 ## In Homebrew Repository
 
