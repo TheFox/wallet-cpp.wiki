@@ -9,7 +9,7 @@
 
 ## In Homebrew Repository
 
-1. Run release script in Homebrew repository.
+1. Run release script.
 
 ## Optional
 
