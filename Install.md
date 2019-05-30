@@ -41,7 +41,7 @@ Only Debian 9 (stretch) is supported.
 Add the public GPG key to the apt sources keyring:
 
 ```bash
-$ wget -qO - 'https://bintray.com/user/downloadSubjectPublicKey?username=bintray' | sudo apt-key add -
+$ wget -qO - 'https://fox21.at/bintray.asc' | sudo apt-key add -
 ```
 
 Verify key on the keyring. This should print out informations about the key:
